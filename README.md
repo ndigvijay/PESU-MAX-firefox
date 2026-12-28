@@ -10,7 +10,7 @@ PESU-MAX is a tool that makes the best use of pesuacademy.
 
 ```bash
 git clone https://github.com/ndigvijay/PESU-MAX-firefox.git
-cd PESU-MAX-firefox/extension/
+cd PESU-MAX-firefox/
 npm i
 ```
 
